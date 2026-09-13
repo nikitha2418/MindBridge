@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindBridge - Mental Health Support for Students</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="page" style="padding-top: 0;">
+        <!-- Splash / Landing -->
+        <section class="hero" style="min-height: 100vh; justify-content: center; background: var(--cream);">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+
+            <div class="hero-content" style="text-align: center; max-width: 520px; margin: 0 auto;">
+                <div style="font-size: 80px; margin-bottom: 24px;">&#127795;</div>
+                <h1 style="font-size: 48px; margin-bottom: 8px;">MindBridge</h1>
+                <p style="margin: 0 auto 40px; text-align: center; color: var(--text-body);">
+                    your mental wellness companion
+                </p>
+
+                <div style="display: flex; flex-direction: column; gap: 12px; align-items: center;">
+                    <a href="pages/login.html" class="btn btn-primary" style="padding: 16px 48px; font-size: 15px; min-width: 220px;">
+                        Begin your journey
+                    </a>
+                    <a href="pages/signup.html" style="font-size: 13px; color: var(--text-muted);">
+                        already have an account? &rarr;
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Onboarding / Features -->
+        <section class="section section-white" style="padding: 64px 60px;">
+            <div style="text-align: center; margin-bottom: 48px;">
+                <div style="font-size: 56px; margin-bottom: 16px;">&#127795;</div>
+                <h2 style="font-family: 'Playfair Display', serif; font-size: 28px; margin-bottom: 8px;">Grow your wellness tree</h2>
+                <p style="color: var(--text-body); max-width: 400px; margin: 0 auto; font-size: 14px; line-height: 1.7;">
+                    Log your mood daily and watch your tree bloom from seed to full flower.
+                </p>
+            </div>
+
+            <div class="feature-row">
+                <div class="feature-visual">
+                    <div class="bg-blob" style="background: var(--cream-dark);"></div>
+                    <div class="illustration">&#128522;</div>
+                </div>
+                <div class="feature-info">
+                    <div class="feature-tag tag-lavender">Mood Tracking</div>
+                    <h2>Daily check-in</h2>
+                    <p>Track how you're feeling with simple mood logging. See patterns and celebrate good days.</p>
+                </div>
+            </div>
+
+            <div class="feature-row reverse">
+                <div class="feature-visual">
+                    <div class="bg-blob" style="background: var(--green-light);"></div>
+                    <div class="illustration">&#128221;</div>
+                </div>
+                <div class="feature-info">
+                    <div class="feature-tag tag-sky">Journaling</div>
+                    <h2>Your thoughts, privately held</h2>
+                    <p>Express your thoughts freely in a safe space. Writing heals and creates clarity.</p>
+                </div>
+            </div>
+
+            <div class="feature-row">
+                <div class="feature-visual">
+                    <div class="bg-blob" style="background: var(--sand);"></div>
+                    <div class="illustration">&#129302;</div>
+                </div>
+                <div class="feature-info">
+                    <div class="feature-tag tag-pink">Wellness Companion</div>
+                    <h2>Always here for you</h2>
+                    <p>Talk to your wellness companion anytime. Get supportive responses and coping strategies.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="section" style="text-align: center; padding: 64px 60px; background: var(--cream);">
+            <div style="font-size: 48px; margin-bottom: 20px;">&#127793;</div>
+            <h2 style="font-family: 'Playfair Display', serif; font-size: 28px; margin-bottom: 8px;">Ready to begin?</h2>
+            <p style="color: var(--text-body); margin-bottom: 28px; font-size: 14px;">Join students nurturing their mental wellness</p>
+            <a href="pages/signup.html" class="btn btn-primary" style="padding: 16px 44px; font-size: 15px;">
+                Start my day &rarr;
+            </a>
+        </section>
+    </div>
+
+    <script src="js/api.js?v=2"></script>
+    <script src="js/app.js?v=2"></script>
+    <script>
+        if (api.isLoggedIn()) {
+            window.location.href = 'pages/dashboard.html';
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MindBridge Diagnostic</title>
+    <style>
+        body { font-family: system-ui, sans-serif; max-width: 640px; margin: 40px auto; padding: 0 20px; background: #faf7f8; }
+        h1 { font-size: 22px; }
+        .step { padding: 14px 18px; margin: 10px 0; border-radius: 10px; background: white; border: 1px solid #e5dce0; font-size: 15px; }
+        .ok { border-left: 6px solid #2e9e5b; }
+        .fail { border-left: 6px solid #d33; background: #fff5f5; }
+        .pending { border-left: 6px solid #bbb; color: #888; }
+        .detail { font-size: 12px; color: #a33; margin-top: 6px; word-break: break-all; }
+        #goBtn { display: none; margin-top: 20px; padding: 14px 28px; font-size: 16px; background: #933b5b; color: white; border: none; border-radius: 999px; cursor: pointer; }
+        .origin { font-size: 13px; color: #666; margin-bottom: 20px; }
+    </style>
+</head>
+<body>
+    <h1>&#127793; MindBridge Login Diagnostic</h1>
+    <div class="origin">You are on: <b id="origin"></b></div>
+    <div class="step pending" id="s1">1. Browser can save data (localStorage)&hellip;</div>
+    <div class="step pending" id="s2">2. Backend server is reachable&hellip;</div>
+    <div class="step pending" id="s3">3. Login works&hellip;</div>
+    <div class="step pending" id="s4">4. Token is accepted by the dashboard APIs&hellip;</div>
+    <div class="step pending" id="s5">5. Token survives to the next page&hellip;</div>
+    <button id="goBtn" onclick="location.href='pages/dashboard.html'">&#10003; All good &mdash; open the dashboard</button>
+
+    <script>
+    document.getElementById('origin').textContent = location.href;
+
+    function mark(id, ok, detail) {
+        const el = document.getElementById(id);
+        el.classList.remove('pending');
+        el.classList.add(ok ? 'ok' : 'fail');
+        el.innerHTML = el.innerHTML.replace('&hellip;', '').replace('…', '') + (ok ? ' &#9989; OK' : ' &#10060; FAILED');
+        if (detail) el.innerHTML += '<div class="detail">' + detail + '</div>';
+        return ok;
+    }
+
+    (async () => {
+        // 1. localStorage
+        try {
+            localStorage.setItem('_diag', 'x');
+            if (localStorage.getItem('_diag') !== 'x') throw new Error('read-back failed');
+            localStorage.removeItem('_diag');
+            mark('s1', true);
+        } catch (e) {
+            mark('s1', false, 'Your browser is blocking site data. Check browser privacy settings / allow cookies for this site. (' + e.message + ')');
+            return;
+        }
+
+        // 2. backend reachable
+        try {
+            const r = await fetch('http://localhost:8080/api/affirmations/random');
+            mark('s2', true);
+        } catch (e) {
+            mark('s2', false, 'Cannot reach http://localhost:8080 &mdash; backend not running, or an extension/firewall is blocking it. (' + e.message + ')');
+            return;
+        }
+
+        // 3. login
+        let token;
+        try {
+            const r = await fetch('http://localhost:8080/api/auth/login', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ email: 'smoke@test.com', password: 'Test1234' })
+            });
+            const data = await r.json();
+            if (!r.ok || !data.token) throw new Error(data.error || ('HTTP ' + r.status));
+            token = data.token;
+            localStorage.setItem('token', data.token);
+            localStorage.setItem('fullName', data.fullName);
+            localStorage.setItem('email', data.email);
+            mark('s3', true);
+        } catch (e) {
+            mark('s3', false, e.message);
+            return;
+        }
+
+        // 4. authorized API call
+        try {
+            const r = await fetch('http://localhost:8080/api/analytics/summary', {
+                headers: { 'Authorization': 'Bearer ' + token }
+            });
+            if (!r.ok) throw new Error('HTTP ' + r.status + ' ' + (await r.text()).slice(0, 200));
+            mark('s4', true);
+        } catch (e) {
+            mark('s4', false, e.message);
+            return;
+        }
+
+        // 5. token persisted
+        const persisted = localStorage.getItem('token');
+        if (persisted === token) {
+            mark('s5', true);
+            document.getElementById('goBtn').style.display = 'block';
+        } else {
+            mark('s5', false, 'Token was saved but disappeared &mdash; a browser extension or privacy mode is wiping storage.');
+        }
+    })();
+    </script>
+</body>
+</html>

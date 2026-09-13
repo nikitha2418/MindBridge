@@ -1,0 +1,312 @@
+[INFO] Scanning for projects...
+Downloading from central: https://repo.maven.apache.org/maven2/io/github/git-commit-id/maven-metadata.xml
+Downloading from central: https://repo.maven.apache.org/maven2/org/jooq/maven-metadata.xml
+Downloading from central: https://repo.maven.apache.org/maven2/org/flywaydb/maven-metadata.xml
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/maven-metadata.xml
+Progress (1): 234 BProgress (2): 234 B | 398 BProgress (3): 234 B | 398 B | 249 B                                   Downloaded from central: https://repo.maven.apache.org/maven2/org/jooq/maven-metadata.xml (398 B at 343 B/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/maven-metadata.xml
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/maven-metadata.xml (249 B at 214 B/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/liquibase/maven-metadata.xml
+Downloaded from central: https://repo.maven.apache.org/maven2/org/flywaydb/maven-metadata.xml (234 B at 200 B/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/graalvm/buildtools/maven-metadata.xml
+Progress (1): 255 B                   Downloaded from central: https://repo.maven.apache.org/maven2/io/github/git-commit-id/maven-metadata.xml (255 B at 206 B/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-metadata.xml
+Progress (1): 394 BProgress (2): 394 B | 375 B                           Downloaded from central: https://repo.maven.apache.org/maven2/org/liquibase/maven-metadata.xml (394 B at 3.7 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/mojo/maven-metadata.xml
+Progress (2): 375 B | 242 B                           Downloaded from central: https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/maven-metadata.xml (375 B at 3.2 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/org/graalvm/buildtools/maven-metadata.xml (242 B at 2.2 kB/s)
+Progress (1): 3.7 kBProgress (1): 7.5 kBProgress (1): 13 kB Progress (1): 19 kBProgress (1): 20 kB                   Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/mojo/maven-metadata.xml (20 kB at 145 kB/s)
+Progress (1): 3.9 kBProgress (1): 7.7 kBProgress (1): 10 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-metadata.xml (10 kB at 42 kB/s)
+[INFO] 
+[INFO] -------------------< com.mindbridge:mindbridge-app >--------------------
+[INFO] Building MindBridge 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.2.4:run (default-cli) > test-compile @ mindbridge-app >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ mindbridge-app ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ mindbridge-app ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ mindbridge-app ---
+[INFO] skip non existing resourceDirectory D:\MindBridge\backend\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ mindbridge-app ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] <<< spring-boot:3.2.4:run (default-cli) < test-compile @ mindbridge-app <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.2.4:run (default-cli) @ mindbridge-app ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.4)
+
+2026-09-10T20:07:56.415+05:30  INFO 3184 --- [MindBridge] [           main] c.mindbridge.app.MindBridgeApplication   : Starting MindBridgeApplication using Java 17.0.12 with PID 3184 (D:\MindBridge\backend\target\classes started by Lenovo in D:\MindBridge\backend)
+2026-09-10T20:07:56.418+05:30  INFO 3184 --- [MindBridge] [           main] c.mindbridge.app.MindBridgeApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-09-10T20:07:57.191+05:30  INFO 3184 --- [MindBridge] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-09-10T20:07:57.263+05:30  INFO 3184 --- [MindBridge] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 64 ms. Found 7 JPA repository interfaces.
+2026-09-10T20:07:57.846+05:30  INFO 3184 --- [MindBridge] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-09-10T20:07:57.862+05:30  INFO 3184 --- [MindBridge] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-09-10T20:07:57.862+05:30  INFO 3184 --- [MindBridge] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.19]
+2026-09-10T20:07:57.917+05:30  INFO 3184 --- [MindBridge] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-09-10T20:07:57.919+05:30  INFO 3184 --- [MindBridge] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1442 ms
+2026-09-10T20:07:58.076+05:30  INFO 3184 --- [MindBridge] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-09-10T20:07:58.141+05:30  INFO 3184 --- [MindBridge] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-09-10T20:07:58.169+05:30  INFO 3184 --- [MindBridge] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-09-10T20:07:58.430+05:30  INFO 3184 --- [MindBridge] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-09-10T20:07:58.461+05:30  INFO 3184 --- [MindBridge] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-09-10T20:07:58.753+05:30  INFO 3184 --- [MindBridge] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@781c2497
+2026-09-10T20:07:58.754+05:30  INFO 3184 --- [MindBridge] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-09-10T20:07:58.829+05:30  WARN 3184 --- [MindBridge] [           main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-09-10T20:07:59.796+05:30  INFO 3184 --- [MindBridge] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-09-10T20:07:59.995+05:30  INFO 3184 --- [MindBridge] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-09-10T20:08:00.496+05:30  WARN 3184 --- [MindBridge] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-09-10T20:08:00.516+05:30  WARN 3184 --- [MindBridge] [           main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 6012a084-1408-4cf0-9609-cf7a0bf4a3a3
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-09-10T20:08:00.776+05:30  INFO 3184 --- [MindBridge] [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@524418a2, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@322593ed, org.springframework.security.web.context.SecurityContextHolderFilter@4b3eaf39, org.springframework.security.web.header.HeaderWriterFilter@62a6a47e, org.springframework.web.filter.CorsFilter@67062a93, org.springframework.security.web.authentication.logout.LogoutFilter@29f114e0, com.mindbridge.app.security.JwtAuthFilter@24eeac69, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@154208f2, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@318a81a0, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@5b4ce00, org.springframework.security.web.session.SessionManagementFilter@be9bf2e, org.springframework.security.web.access.ExceptionTranslationFilter@3b9c05f, org.springframework.security.web.access.intercept.AuthorizationFilter@4dc5b887]
+2026-09-10T20:08:00.992+05:30  INFO 3184 --- [MindBridge] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-09-10T20:08:01.000+05:30  INFO 3184 --- [MindBridge] [           main] c.mindbridge.app.MindBridgeApplication   : Started MindBridgeApplication in 4.905 seconds (process running for 5.244)
+2026-09-10T20:10:58.246+05:30  INFO 3184 --- [MindBridge] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-09-10T20:10:58.246+05:30  INFO 3184 --- [MindBridge] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-09-10T20:10:58.248+05:30  INFO 3184 --- [MindBridge] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.password,
+        u1_0.university,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-09-10T20:55:07.338+05:30  WARN 3184 --- [MindBridge] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=4m37s858ms418탎800ns).
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.password,
+        u1_0.university,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.password,
+        u1_0.university,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        al1_0.id,
+        al1_0.activity_type,
+        al1_0.performed_at,
+        al1_0.points_earned,
+        al1_0.user_id 
+    from
+        activity_log al1_0 
+    left join
+        users u1_0 
+            on u1_0.id=al1_0.user_id 
+    where
+        u1_0.id=? 
+    order by
+        al1_0.performed_at desc
+Hibernate: 
+    select
+        gp1_0.id,
+        gp1_0.created_at,
+        gp1_0.experience_points,
+        gp1_0.growth_stage,
+        gp1_0.plant_name,
+        gp1_0.updated_at,
+        gp1_0.user_id 
+    from
+        garden_plants gp1_0 
+    left join
+        users u1_0 
+            on u1_0.id=gp1_0.user_id 
+    where
+        u1_0.id=? 
+    order by
+        gp1_0.created_at desc
+Hibernate: 
+    select
+        me1_0.id,
+        me1_0.logged_at,
+        me1_0.mood_level,
+        me1_0.mood_note,
+        me1_0.user_id 
+    from
+        mood_entries me1_0 
+    left join
+        users u1_0 
+            on u1_0.id=me1_0.user_id 
+    where
+        u1_0.id=? 
+    order by
+        me1_0.logged_at desc
+Hibernate: 
+    select
+        al1_0.id,
+        al1_0.activity_type,
+        al1_0.performed_at,
+        al1_0.points_earned,
+        al1_0.user_id 
+    from
+        activity_log al1_0 
+    left join
+        users u1_0 
+            on u1_0.id=al1_0.user_id 
+    where
+        u1_0.id=? 
+    order by
+        al1_0.performed_at desc
+Hibernate: 
+    select
+        j1_0.id,
+        j1_0.content,
+        j1_0.created_at,
+        j1_0.title,
+        j1_0.user_id 
+    from
+        journals j1_0 
+    left join
+        users u1_0 
+            on u1_0.id=j1_0.user_id 
+    where
+        u1_0.id=? 
+    order by
+        j1_0.created_at desc
+Hibernate: 
+    select
+        me1_0.id,
+        me1_0.logged_at,
+        me1_0.mood_level,
+        me1_0.mood_note,
+        me1_0.user_id 
+    from
+        mood_entries me1_0 
+    left join
+        users u1_0 
+            on u1_0.id=me1_0.user_id 
+    where
+        u1_0.id=? 
+    order by
+        me1_0.logged_at desc
+Hibernate: 
+    select
+        cm1_0.id,
+        cm1_0.message,
+        cm1_0.sender,
+        cm1_0.sent_at,
+        cm1_0.user_id 
+    from
+        chat_messages cm1_0 
+    left join
+        users u1_0 
+            on u1_0.id=cm1_0.user_id 
+    where
+        u1_0.id=? 
+    order by
+        cm1_0.sent_at
+Hibernate: 
+    select
+        j1_0.id,
+        j1_0.content,
+        j1_0.created_at,
+        j1_0.title,
+        j1_0.user_id 
+    from
+        journals j1_0 
+    left join
+        users u1_0 
+            on u1_0.id=j1_0.user_id 
+    where
+        u1_0.id=? 
+    order by
+        j1_0.created_at desc
+Hibernate: 
+    select
+        gp1_0.id,
+        gp1_0.created_at,
+        gp1_0.experience_points,
+        gp1_0.growth_stage,
+        gp1_0.plant_name,
+        gp1_0.updated_at,
+        gp1_0.user_id 
+    from
+        garden_plants gp1_0 
+    left join
+        users u1_0 
+            on u1_0.id=gp1_0.user_id 
+    where
+        u1_0.id=? 
+    order by
+        gp1_0.created_at desc
+Hibernate: 
+    select
+        al1_0.id,
+        al1_0.activity_type,
+        al1_0.performed_at,
+        al1_0.points_earned,
+        al1_0.user_id 
+    from
+        activity_log al1_0 
+    left join
+        users u1_0 
+            on u1_0.id=al1_0.user_id 
+    where
+        u1_0.id=? 
+    order by
+        al1_0.performed_at desc
+Hibernate: 
+    select
+        gp1_0.id,
+        gp1_0.created_at,
+        gp1_0.experience_points,
+        gp1_0.growth_stage,
+        gp1_0.plant_name,
+        gp1_0.updated_at,
+        gp1_0.user_id 
+    from
+        garden_plants gp1_0 
+    left join
+        users u1_0 
+            on u1_0.id=gp1_0.user_id 
+    where
+        u1_0.id=? 
+    order by
+        gp1_0.created_at desc
+2026-09-10T21:05:40.573+05:30  WARN 3184 --- [MindBridge] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=4m3s113ms157탎900ns).
+2026-09-10T21:45:10.275+05:30  WARN 3184 --- [MindBridge] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=25m29s371ms91탎400ns).
+2026-09-10T21:55:49.143+05:30  WARN 3184 --- [MindBridge] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=7m38s820ms877탎900ns).
+2026-09-10T22:07:12.583+05:30  WARN 3184 --- [MindBridge] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m23s254ms616탎200ns).
