@@ -1,4 +1,4 @@
-# MindBridge - Digital Mental Health & Psychological Support System
+https://docs.google.com/presentation/d/1HLuA3z1CUs5or6NKuOlGVwrS480iJl4d/edit?slide=id.p1#slide=id.p1# MindBridge - Digital Mental Health & Psychological Support System
 
 A comprehensive digital platform designed to help students in higher education manage stress, anxiety, and emotional wellbeing through mood tracking, journaling, a supportive wellness chatbot, and a unique gamified Virtual Mental Health Garden.
 
@@ -254,9 +254,10 @@ The application uses 7 tables, all auto-created by Hibernate:
 
 ---
 
-## Screenshots
+## PPT PRESENTATION
 
-> Add screenshots of each page here after running the application.
+> https://docs.google.com/presentation/d/1HLuA3z1CUs5or6NKuOlGVwrS480iJl4d/edit?slide=id.p1#slide=id.p1
+
 
 ---
 
