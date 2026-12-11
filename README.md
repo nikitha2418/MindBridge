@@ -259,6 +259,7 @@ The application uses 7 tables, all auto-created by Hibernate:
 > https://docs.google.com/presentation/d/1HLuA3z1CUs5or6NKuOlGVwrS480iJl4d/edit?slide=id.p1#slide=id.p1
 
 
+
 ---
 
 ## License
